@@ -1,0 +1,143 @@
+CSHARP ÖSSZEFOGLALÓ:
+
+If:
+if (szam > 0)
+{
+    Console.WriteLine("Pozitív");
+}
+else
+{
+    Console.WriteLine("Nem pozitív");
+}
+
+
+Switch:
+switch (szam)
+{
+    case 1:
+        Console.WriteLine("Egy");
+        break;
+    default:
+        Console.WriteLine("Más");
+        break;
+}
+
+
+For:
+for (int i = 0; i < 5; i++)
+{
+    Console.WriteLine(i);
+}
+
+While:
+while (szam > 0)
+{
+    szam--;
+}
+
+
+
+Foreach:
+int[] tomb = {1, 2, 3};
+foreach (int x in tomb)
+{
+    Console.WriteLine(x);
+}
+
+
+
+
+Függvények:
+static int Osszead(int a, int b)
+{
+    return a + b;
+}
+
+
+használat: int eredmeny = Osszead(3, 4);
+
+
+
+Tömb:
+int[] szamok = new int[3];
+szamok[0] = 10;
+
+
+
+Lista:
+List<int> lista = new List<int>();
+lista.Add(5);
+lista.Add(10);
+
+
+Osztály:
+class Auto
+{
+    public string marka;
+    public int ev;
+
+    public void Kiir()
+    {
+        Console.WriteLine(marka + " " + ev);
+    }
+}
+Példányosítása:
+Auto a = new Auto();
+a.marka = "BMW";
+a.ev = 2020;
+a.Kiir();
+
+
+Konstruktor:
+class Auto
+{
+    public string marka;
+
+    public Auto(string m)
+    {
+        marka = m;
+    }
+}
+
+Encapsulation (bezárás):
+private int sebesseg;
+
+public int GetSebesseg()
+{
+    return sebesseg;
+}
+
+public void SetSebesseg(int s)
+{
+    sebesseg = s;
+}
+modern változata: public int Sebesseg { get; set; }
+
+
+Öröklődés:
+class Jarmu
+{
+    public void Megy() { }
+}
+
+class Auto : Jarmu
+{
+}
+
+
+Try-Catch (Kivételkezelés):
+try
+{
+    int x = int.Parse("abc");
+}
+catch (Exception e)
+{
+    Console.WriteLine("Hiba");
+}
+
+
+
+Fájlkezelés:
+File.WriteAllText("file.txt", "Hello");
+
+string szoveg = File.ReadAllText("file.txt");
